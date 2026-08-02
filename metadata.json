@@ -1,0 +1,6 @@
+{
+  "name": "SmartSaver Hub - Financial Calculators & Verified Deals",
+  "description": "Interactive smart financial calculators (SIP, EMI, Tax, Freelance) paired with a verified deals and coupon discount aggregator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
